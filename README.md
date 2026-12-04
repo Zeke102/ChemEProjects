@@ -15,7 +15,7 @@ process with recycle/purge system.
 
 ### Bypass Fraction New Wells vs. Current Wells
 
-Memo and excel graph regarding how much raw gas can bypass the membrane in the current feed versus new wells
+Memo and Excel graph regarding how much raw gas can bypass the membrane in the current feed versus new wells
 
 ### Recovery vs. Brine Concentration
 
