@@ -12,3 +12,11 @@ balances, data analysis, and process design.
 
 An Excel-based process model developed to analyze an ethanol-water separation
 process with recycle/purge system.
+
+### Bypass Fraction New Wells vs. Current Wells
+
+Memo and excel graph regarding how much raw gas can bypass the membrane in the current feed versus new wells
+
+### Recovery vs. Brine Concentration
+
+Memo and Excel work on small utility to treat brackish groundwater with a reverse osmosis (RO) unit. Calculating water recovery limit in system.
